@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<whdbooter timestamp="2026-12-02 at 03:00:02">
+<whdbooter timestamp="2026-12-04 at 03:00:02">
 	<game filename="1001StolenIdeas_v1.01_Airwalk" sha1="c1857fce1653d8eec30589f6073377381dd1cfcb">
 		<name>1001 Stolen Ideas</name>
 		<subpath>1001StolenIdeas</subpath>
@@ -296333,7 +296333,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>Powermonger.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:L:Fast RAM use:Auto,Off,On
 			C3:X:All maps conquered:0
@@ -296500,6 +296500,180 @@
 		</slave>
 		<hardware>
 			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Prophecy1VikingChild_v1.3_2557" sha1="c3901add6ff1b6d3d28d965c10f82fee01e13088">
+		<name>Prophecy I - Viking Child</name>
+		<subpath>Prophecy1VikingChild</subpath>
+		<variant_uuid>e532b974-1750-5aa9-ac77-42aab62dde4c</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>Prophecy1VikingChild.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>Prophecy1VikingChild.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Unlimited Lives
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=FALSE
+			SCREEN_HEIGHT=400
+			SCREEN_WIDTH=720
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Alien3_v2.2_Earok" sha1="80a928a2ed2440c2acd0669a99771c150d40b40b">
+		<name>Alien 3 Earok</name>
+		<subpath>Alien3Earok</subpath>
+		<variant_uuid>8e3cc66f-51a5-5a1d-8910-b2c552e70713</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>Alien3Earok.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>Alien3Earok.slave</filename>
+			<datapath></datapath>
+			<custom>
+			C1:X:Unlimited time:0
+			C1:X:Unlimited energy:1
+			C1:X:Unlimited ammo:2
+			C1:X:Unlimited lives:3
+			C1:X:Instant Recovery:4
+			C2:B:Use CD32 pad
+			C3:L:Start Level:1-1,1-2,1-3,1-G,2-1,2-2,2-3,2-G,3-1,3-2,3-3,3-G,4-1,4-2,4-3,4-G,5-1,5-2,5-3,5-G
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Alien3_v2.2_Hexaae_0261" sha1="fa6d51b4ac270533bf0b721cec4a25b2f1d31b57">
+		<name>Alien 3 Hexaae</name>
+		<subpath>Alien3Hexaae</subpath>
+		<variant_uuid>701c7d20-707b-52f6-b657-de4daf25af74</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>Alien3Hexaae.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>Alien3Hexaae.slave</filename>
+			<datapath></datapath>
+			<custom>
+			BW
+			C1:B:Infinite time
+			C2:L:Alien charge speed:Default,85%,75%,60%
+			C3:L:Frame rate limit:25 fps,17 fps,12.5 fps,Off
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="RuffNTumble_v1.2_ForestJumpFix" sha1="74ccddc95e145519556e51ca953cceca24df6ed6">
+		<name>Ruff NTumble FJF</name>
+		<subpath>RuffNTumbleFJF</subpath>
+		<variant_uuid>39cc9552-2ce9-5450-a4ee-d5dccca5ffeb</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>RuffNTumbleFJF.Slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>RuffNTumbleFJF.Slave</filename>
+			<datapath></datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="RuffNTumble_v1.2_ForestJumpFix_512k" sha1="c7ebd896a7bca9d177de8239ff059d40752c7d28">
+		<name>Ruff NTumble FJF (512Kb)</name>
+		<subpath>RuffNTumbleFJF512k</subpath>
+		<variant_uuid>c5e90d4a-e5da-5711-83f8-a4b467972c55</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>RuffNTumbleFJF512k.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>RuffNTumbleFJF512k.slave</filename>
+			<datapath></datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="SecretWeaponsOfTheLuftwaffe_v1.3" sha1="c4125e5cc983f20342bdc663f1e010d113adbfb1">
+		<name>SWOTLuftwaffe</name>
+		<subpath>SWOTLuftwaffe</subpath>
+		<variant_uuid>e16ef254-dd18-5639-a1c2-426552f1471e</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>SWOTLuftwaffe.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>SWOTLuftwaffe.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Their Finest Hour sound effects
+			C2:B:Analog joystick in port 2
+			C3:B:OCS/ECS display on AGA
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="SecretWeaponsOfTheLuftwaffe_v1.3_512k" sha1="0244ff2631013ceabc2ca58c2ba51a7f43e75b30">
+		<name>SWOTLuftwaffe (512Kb)</name>
+		<subpath>SWOTLuftwaffe512k</subpath>
+		<variant_uuid>6b6b4bf1-d36e-5b1b-88bf-245e42ee9167</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>SWOTLuftwaffe512k.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>SWOTLuftwaffe512k.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Their Finest Hour sound effects
+			C2:B:Analog joystick in port 2
+			C3:B:OCS/ECS display on AGA
+			</custom>
+		</slave>
+		<hardware>
 			PRIMARY_CONTROL=JOYSTICK
 			PORT0=JOY
 			PORT1=JOY

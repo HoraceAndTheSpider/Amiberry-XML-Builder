@@ -1,4 +1,4 @@
-Scanned file log: 2026-12-02 at 03:00:02
+Scanned file log: 2026-12-04 at 03:00:02
 Skipped: 1001StolenIdeas_v1.01_Airwalk.lha
 Skipped: 1001StolenIdeas_v1.0_Airwalk.lha
 Skipped: 100MostRememberedGamesOnThe64_v1.01_PerHaakanSundell&RonBirk.lha
@@ -5296,6 +5296,7 @@ Skipped: ProjectX_v1.4_0886.lha
 Skipped: Projectyle_v1.11_0379.lha
 Skipped: Projectyle_v2.0_0379.lha
 Skipped: Prophecy1VikingChild_v1.2_2557.lha
+Scanned: Prophecy I - Viking Child
 Skipped: ProPowerBoatSimulator_v1.1_1803.lha
 Skipped: ProSoccer2190_v1.0_1563.lha
 Skipped: ProspectorInTheMazesOfXor_v1.0_1465.lha
@@ -5403,7 +5404,7 @@ Skipped: PowermongerWW1Edition_v1.0_0614.lha
 Skipped: Powermonger_v1.3_0081.lha
 Skipped: Powermonger_v1.4.1_0081.lha
 Skipped: Powermonger_v1.4_0081.lha
-Scanned: Powermonger
+Skipped: Powermonger_v1.5_0081.lha
 Skipped: PowerPinball_v1.1.lha
 Skipped: PowerPinball_v1.1_CDTV.lha
 Skipped: Powerplay_v1.1_0856.lha
@@ -7386,10 +7387,12 @@ Skipped: AddamsFamily_v1.4_BETA_0419.lha
 Skipped: AddamsFamily_v2.0_TheBackgroundsEdition.lha
 Skipped: Aladdin_v1.8_AGA_0420.lha
 Skipped: Alien3_v2.2.lha
-Scanned: Alien Breed 3D [AGA]
-Scanned: Alien Breed 3D [CD32]
-Scanned: Alien Breed 3D (No Music) [AGA]
-Scanned: Alien Breed 3D (No Music) [CD32]
+Scanned: Alien 3 Earok
+Scanned: Alien 3 Hexaae
+Skipped: AlienBreed3D_v2.0b_AGA_0624.lha
+Skipped: AlienBreed3D_v2.0b_CD32.lha
+Skipped: AlienBreed3D_v2.0b_NoMusic_AGA_0624.lha
+Skipped: AlienBreed3D_v2.0b_NoMusic_CD32.lha
 Skipped: AllTerrainRacingXmasDemo_v1.3.lha
 Skipped: Amidar_v1.0.lha
 Skipped: AmiRobbo2Demo_v1.0.lha
@@ -7687,10 +7690,14 @@ Skipped: RocNRope_v1.0_AGA.lha
 Skipped: RogueDeclanZeroAmigaAddictEdition_v1.0.2.lha
 Skipped: RogueDeclanZero_v1.0.lha
 Skipped: RollingThunder_v1.0_AGA.lha
+Scanned: Ruff NTumble FJF
+Scanned: Ruff NTumble FJF (512Kb)
 Skipped: StuntCarRacerTNT_v1.4_BETA.lha
 Skipped: Scramble_v1.0.lha
 Skipped: SecretWeaponsOfTheLuftwaffe_v1.2.lha
 Skipped: SecretWeaponsOfTheLuftwaffe_v1.2_512k.lha
+Scanned: SWOTLuftwaffe
+Scanned: SWOTLuftwaffe (512Kb)
 Skipped: SensibleWorldOfSoccer9697Editor_v0.91b.lha
 Skipped: SensibleWorldOfSoccer9697Editor_v0.94b.lha
 Skipped: Sentinel_v2.0b_3025.lha
@@ -7726,7 +7733,7 @@ Skipped: SuperCars2_v0.91_AGA.lha
 Skipped: SuperGemZ_v1.0.lha
 Skipped: SuperHangOn_v1.5_Hack_by_Earok.lha
 Skipped: SuperMonacoGP_v1.2_BETA.lha
-Scanned: SSF 2 DX 2026 [AGA]
+Skipped: SuperStreetFighter2DX2026_v1.4_AGA.lha
 Skipped: TestDrive_v2.0b_0089.lha
 Skipped: Tetris_v1.02_AGA.lha
 Skipped: Tetris_v1.03_AGA.lha

@@ -1,4 +1,4 @@
-Scanned file log: 2026-12-09 at 03:00:02
+Scanned file log: 2026-12-11 at 03:00:03
 Skipped: 1001StolenIdeas_v1.01_Airwalk.lha
 Skipped: 1001StolenIdeas_v1.0_Airwalk.lha
 Skipped: 100MostRememberedGamesOnThe64_v1.01_PerHaakanSundell&RonBirk.lha
@@ -3888,7 +3888,9 @@ Skipped: JamesBondTheStealthAffair_v2.1_NTSC_2016.lha
 Skipped: JamesPond2_v1.0_CD32.lha
 Skipped: JamesPond2_v1.1_AGA_1354.lha
 Skipped: JamesPond2_v1.3_1352.lha
+Scanned: James Pond 2 - Robocod
 Skipped: JamesPond2_v2.0_AGA_1354.lha
+Scanned: James Pond 2 - Robocod [AGA]
 Skipped: JamesPond3_V1.02_CD32.lha
 Skipped: JungleBook_v1.0_0516.lha
 Skipped: JungleStrike_v1.1_0188.lha
@@ -5396,6 +5398,7 @@ Skipped: Perihelion_v1.4_0799.lha
 Skipped: PersianGulfInferno_v1.0.lha
 Skipped: PersonalNightmare_v1.0_2650.lha
 Skipped: Powder_v1.0.lha
+Scanned: Powder
 Skipped: PowerDrift_v1.3_1444.lha
 Skipped: PowerDrift_v1.4_1444.lha
 Skipped: PowerDrive_v1.0_1658.lha
@@ -7432,6 +7435,7 @@ Skipped: Castlevania_v1.2_AGA_June2024.lha
 Skipped: Castlevania_v1.2_AGA_November2025.lha
 Skipped: Castlevania_v1.2_AGA_October2024.lha
 Skipped: Castlevania_v1.2_AGA_October2025.lha
+Skipped: ChaosEngine_v1.2_TwinStick_0106.lha
 Scanned: Chaos Engine TS
 Skipped: Citadel_v1.3_RemonsteredEdition.lha
 Skipped: Citadel_v1.4_RemonsteredEdition.lha
@@ -7481,7 +7485,7 @@ Skipped: ElevatorAction_v1.0_ECS.lha
 Skipped: ElevatorAction_v1.0_OCS.lha
 Skipped: Elvira_v1.3_De_German_fix_by_Torti-the-Smurf.lha
 Skipped: Elysium_v1.0_De.lha
-Scanned: Star Wars - The Empire Strikes Back
+Skipped: EmpireStrikesBack_v2.0b_1235.lha
 Skipped: Encounter_v2.0b_0651.lha
 Skipped: EvilGarden_v1.0.lha
 Skipped: EyeOfTheBeholder2_v0.1_AGA.lha
@@ -7553,6 +7557,7 @@ Skipped: Indianapolis500_v4.0b_0686.lha
 Skipped: InternationalKarate_v1.0.lha
 Skipped: InternationalKarate_v1.0_AtariST.lha
 Skipped: JaguarXJ220_v1.0_1200.lha
+Skipped: JaguarXJ220_v1.7_1200.lha
 Scanned: Jaguar XJ220
 Skipped: JailBreak_v1.02_1MB.lha
 Skipped: JailBreak_v1.02_2MB.lha
@@ -7689,7 +7694,7 @@ Skipped: RickDangerous_v1.2_AGA.lha
 Skipped: RoadRash_v3.0b_1313.lha
 Skipped: RobinsonsRequiem_v2.0b.lha
 Skipped: RobinsonsRequiem_v2.0b_AGA_1866.lha
-Scanned: Robo Cop [AGA]
+Skipped: RoboCop_v1.2_AGA.lha
 Skipped: RocNRope_v1.0.lha
 Skipped: RocNRope_v1.01.lha
 Skipped: RocNRope_v1.01_AGA.lha
@@ -7742,7 +7747,7 @@ Skipped: SuperHangOn_v1.5_Hack_by_Earok.lha
 Skipped: SuperMonacoGP_v1.2_BETA.lha
 Skipped: SuperStreetFighter2DX2026_v1.4_AGA.lha
 Skipped: SuperStreetFighter2DX2026_v1.5e_AGA.lha
-Scanned: SSF 2 DX 2026 [AGA]
+Skipped: SuperStreetFighter2DX2026_v2.0_AGA.lha
 Skipped: TestDrive_v2.0b_0089.lha
 Skipped: Tetris_v1.02_AGA.lha
 Skipped: Tetris_v1.03_AGA.lha

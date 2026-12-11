@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<whdbooter timestamp="2026-12-09 at 03:00:02">
+<whdbooter timestamp="2026-12-11 at 03:00:03">
 	<game filename="1001StolenIdeas_v1.01_Airwalk" sha1="c1857fce1653d8eec30589f6073377381dd1cfcb">
 		<name>1001 Stolen Ideas</name>
 		<subpath>1001StolenIdeas</subpath>
@@ -296787,7 +296787,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>ChaosEngineTS.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			BW
 			C1:X:Trainer Infinite Energy:0
@@ -296813,7 +296813,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>EmpireStrikesBack.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:B:Enhanced framerate
 			C2:B:Unlimited Shields
@@ -296896,6 +296896,149 @@
 		</slave>
 		<hardware>
 			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="JamesPond2_v2.0_1352" sha1="e3048112717e8fb2c10d966879d8418e7d4b34b4">
+		<name>James Pond 2 - Robocod</name>
+		<subpath>JamesPond2</subpath>
+		<variant_uuid>acc15071-98b6-59a7-a934-b1ad438a4f2b</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>JamesPond2.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>JamesPond2.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Unlimited Lives:0
+			C1:X:Unlimited Energy:1
+			C1:X:Unlimited Credits:2
+			C1:X:Enable Built-In Cheat:3
+			C2:B:Enable 2-Button Jump
+			C3:B:Force Blitter Waits on 68000
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=FALSE
+			SCREEN_HEIGHT=432
+			SCREEN_WIDTH=720
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=NONE
+			SCREEN_OFFSETV=15
+		</hardware>
+		<custom_controls>
+			joyport1_amiberry_custom_none_b=Joy2 Up
+			joyport1_amiberry_custom_none_start=P
+		</custom_controls>
+	</game>
+	<game filename="JamesPond2_v2.1_AGA_1354" sha1="5b7df37c105868f9af44be63d5d43abdf3dc4c60">
+		<name>James Pond 2 - Robocod [AGA]</name>
+		<subpath>JamesPond2AGA</subpath>
+		<variant_uuid>613ee7aa-aff5-5be0-863e-1ce70692bcab</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>JamesPond2AGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>JamesPond2AGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C2:B:Enable 2-Button Jump
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=FALSE
+			SCREEN_HEIGHT=432
+			SCREEN_WIDTH=720
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=NONE
+			SCREEN_OFFSETV=15
+		</hardware>
+		<custom_controls>
+			joyport1_amiberry_custom_none_b=Joy2 Up
+			joyport1_amiberry_custom_none_start=P
+		</custom_controls>
+	</game>
+	<game filename="Powder_v1.1" sha1="42242aaaf87ba65bda60f79c2e40fe992d165e9c">
+		<name>Powder</name>
+		<subpath>Powder</subpath>
+		<variant_uuid>e410acf6-cbb7-51fd-ae11-1d4a6ae9a583</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>Powder.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>Powder.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Trainer Infinite Lives:0
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="ChaosEngine_v1.3_TwinStick_0106" sha1="1b308935cc40dee77e51ddf0c098b48d3c132a15">
+		<name>Chaos Engine TS</name>
+		<subpath>ChaosEngineTS</subpath>
+		<variant_uuid>3d4b579e-1f62-5000-8d4e-d1b285dc4d66</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>ChaosEngineTS.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>ChaosEngineTS.slave</filename>
+			<datapath></datapath>
+			<custom>
+			BW
+			C1:X:Trainer Infinite Energy:0
+			C1:X:Trainer 99 Lives:1
+			C2:L:Twin stick:Off,One player (port 0 aims - its fire is special),Two players (player 2 on a 4-player adapter),CD32 pads (buttons aim - shoulders special and swap)
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="JaguarXJ220_v1.8_1200" sha1="08daccf9ffa537baa2ba1112aa3e8ee7cc44e984">
+		<name>Jaguar XJ220</name>
+		<subpath>JaguarXJ220</subpath>
+		<variant_uuid>e1ea034d-64df-5d80-a443-da482a9661cf</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>JaguarXJ220.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>JaguarXJ220.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:L:Scenery distance (020+):Far,Near (as the original)
+			C2:L:Language:Default (English),English,French,German,Italian
+			C3:L:Intro:Normal,Skip (any machine),Straight to menu (not CD32)
+			C4:X:Original sound (020+ mixes both):0
+			C4:X:Original steering and brakes:1
+			C5:L:Frame rate limit (020+):16.7 fps,25 fps,12.5 fps,10 fps,None
+			</custom>
+		</slave>
+		<hardware>
 			PRIMARY_CONTROL=JOYSTICK
 			PORT0=JOY
 			PORT1=JOY

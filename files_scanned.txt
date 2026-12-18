@@ -1,4 +1,4 @@
-Scanned file log: 2026-12-16 at 03:00:04
+Scanned file log: 2026-12-18 at 03:00:03
 Skipped: 1001StolenIdeas_v1.01_Airwalk.lha
 Skipped: 1001StolenIdeas_v1.0_Airwalk.lha
 Skipped: 100MostRememberedGamesOnThe64_v1.01_PerHaakanSundell&RonBirk.lha
@@ -131,6 +131,8 @@ Skipped: CapricornOne_v1.0_Cydonia.lha
 Skipped: CapturedDreams_v1.0_BlackLotus_AGA.lha
 Skipped: CapturedDreams_v1.1_BlackLotus_AGA.lha
 Skipped: CapturedDreams_v1.1_BlackLotus_AGA_Decrunched.lha
+Scanned: Captured Dreams [AGA]
+Scanned: Captured Dreams [AGA] Dec
 Skipped: Cebit89_v1.0_Exact.lha
 Skipped: Cebit90_v1.0_RedSectorInc.lha
 Skipped: Celebration_v1.0_It.lha
@@ -1588,7 +1590,7 @@ Skipped: BlastaBall_v0.1_Arcadia.lha
 Skipped: Blastaball_v1.0_1557.lha
 Skipped: Blastar_v2.1.lha
 Skipped: Blastar_v3.0_2814.lha
-Scanned: Blastar
+Skipped: Blastar_v4.0_2814.lha
 Skipped: Blasteroids_v1.3_0239.lha
 Skipped: BlazingThunder_v1.1_2082.lha
 Skipped: BlazingThunder_v1.2_2082.lha
@@ -1861,7 +1863,7 @@ Skipped: Cadaver&ThePayoff_v2.4_0900.lha
 Skipped: Cadaver&ThePayoff_v3.0_0900.lha
 Skipped: Cadaver&ThePayoff_v3.1_0900.lha
 Skipped: Cadaver&ThePayoff_v3.2_0900.lha
-Scanned: Cadaver & The Payoff
+Skipped: Cadaver&ThePayoff_v3.3_0900.lha
 Skipped: CadaverDemos_v1.0.lha
 Skipped: CadaverDemos_v1.1.lha
 Skipped: CadaverDemos_v1.2.lha
@@ -3232,6 +3234,7 @@ Skipped: FlimbosQuest_v2.1a_0121.lha
 Skipped: FlimbosQuest_v2.2_0121.lha
 Skipped: FlimbosQuest_v2.3_0121.lha
 Skipped: Flink_v2.4_CD32.lha
+Scanned: Flink [CD32]
 Skipped: Flintstones_v1.0_0503.lha
 Skipped: FlipFlop_v1.0.lha
 Skipped: Flipit&Magnose_v1.0_0827.lha
@@ -4163,7 +4166,7 @@ Skipped: LabyrintheDErrare_v1.0_Fr_2582.lha
 Skipped: LabyrintheDOrthophus_v1.0_Fr.lha
 Skipped: Labyrinth_v1.0.1_DetNyeCOMputer_Dk.lha
 Skipped: Labyrinth_v1.0.1_Dk.lha
-Scanned: Lale Savascilari Tr
+Skipped: LaleSavascilari_v1.1_Tr.lha
 Skipped: LAmazoneQueen_v1.0_Fr.lha
 Skipped: LamborghiniAmericanChallenge_v2.10.lha
 Skipped: Lancaster_v1.0_2885.lha
@@ -5843,8 +5846,8 @@ Skipped: ShadowOfTheBeast3_v1.7_0016.lha
 Skipped: ShadowOfTheBeast3_v1.7_NTSC_1176.lha
 Skipped: ShadowOfTheBeast3_v2.1_0016.lha
 Skipped: ShadowOfTheBeast3_v2.1_NTSC_1176.lha
-Scanned: Shadow Of The Beast III
-Scanned: Shadow Of The Beast 3 (NTSC)
+Skipped: ShadowOfTheBeast3_v2.2_0016.lha
+Skipped: ShadowOfTheBeast3_v2.2_NTSC_1176.lha
 Skipped: ShadowOfTheBeastDemo_v1.0.lha
 Skipped: ShadowOfTheBeast_v2.2_1357.lha
 Skipped: ShadowOfTheBeast_v2.3_1357.lha
@@ -5898,6 +5901,10 @@ Skipped: SimCity_v2.0_2193.lha
 Skipped: SimCity_v2.0_512KB_0888.lha
 Skipped: SimCity_v2.0_CDTV.lha
 Skipped: SimCity_v2.0_NTSC_1953.lha
+Scanned: Sim City
+Scanned: Sim City (512Kb)
+Scanned: Sim City [CDTV]
+Scanned: Sim City (NTSC)
 Skipped: SimEarth_v1.0_HiRes_1066.lha
 Skipped: SimEarth_v1.0_HiRes_De.lha
 Skipped: SimEarth_v1.0_HiRes_Fr_2645.lha
@@ -6956,7 +6963,7 @@ Skipped: UltimateXTremeRacing_v1.1_AGA_CD.lha
 Skipped: UMS&DataDisks_v1.0_0753&1694&1794.lha
 Skipped: UMS2NationsAtWar_v1.0_2137.lha
 Skipped: UMS_v1.0_0753.lha
-Scanned: Umut Tarlalari Tr
+Skipped: UmutTarlalari_v1.1_Tr.lha
 Skipped: UnderPressure_v1.0.lha
 Skipped: UnendlicheGeschichte2_v1.4_De.lha
 Skipped: Uninvited_v1.0.lha
@@ -7420,8 +7427,8 @@ Skipped: Bagman_v1.0.lha
 Skipped: Battlehawks1942_v2.0b_0053.lha
 Skipped: BlackTiger_MegaDrive.lha
 Skipped: Boppin_v1.0.lha
-Scanned: Bubba NStix Hexaae
-Scanned: Budokan [AGA] Hexaae
+Skipped: BubbaNStix_v3.2_Hexaae.lha
+Skipped: Budokan_v2.0_AGA_Hexaae.lha
 Skipped: BuggyBoyC64_v0.9_AGA.lha
 Skipped: BuggyBoy_v1.3_BETA_0465.lha
 Skipped: BuggyBoy_v2.0b_0465.lha
@@ -7446,7 +7453,7 @@ Skipped: Castlevania_v1.2_AGA_October2025.lha
 Skipped: ChaosEngine_v1.2_TwinStick_0106.lha
 Skipped: ChaosEngine_v1.3_TwinStick_0106.lha
 Skipped: ChaosEngine_v1.4_TwinStick_0106.lha
-Scanned: Chuck Rock Hexaae
+Skipped: ChuckRock_v1.3_Hexaae.lha
 Skipped: Citadel_v1.3_RemonsteredEdition.lha
 Skipped: Citadel_v1.4_RemonsteredEdition.lha
 Skipped: CityConnection_v1.1_AGA.lha
@@ -7506,7 +7513,10 @@ Skipped: EyeOfTheBeholder_v0.2_AGA.lha
 Skipped: EyeOfTheBeholder_v0.3_AGA.lha
 Skipped: EyeOfTheBeholder_v1.13_AutoMap.lha
 Skipped: EyeOfTheBeholder_v1.13_AutoMap_AGA.lha
-Scanned: FA-18 Interceptor
+Scanned: F-29 Retaliator
+Scanned: F 29 Retaliator Early
+Scanned: F 29 Retaliator (NTSC)
+Skipped: FA18Interceptor_v3.0b_0119.lha
 Skipped: FerrariFormulaOne_v2.0b_0481.lha
 Skipped: FinalFightEnhanced_v1.0.lha
 Skipped: FirstSamurai_v1.6_A1200Version_NONAGA.lha
@@ -7538,8 +7548,8 @@ Skipped: GianaSistersSE_v1.2.lha
 Skipped: GrandPrixCircuit_v2.0b_0008.lha
 Skipped: Gravitar_v1.0.lha
 Skipped: Gravitar_v1.0_68020.lha
-Scanned: Gravitar
-Scanned: Gravitar 68020
+Skipped: Gravitar_v1.1.lha
+Skipped: Gravitar_v1.1_68020.lha
 Skipped: GreatGianaSisters_v1.7_2945.lha
 Skipped: Gunship2000_v4.0b_0808.lha
 Skipped: Gunship2000_v4.0b_AGA_0371.lha
@@ -7580,6 +7590,7 @@ Skipped: JailBreak_v1.02_AGA.lha
 Skipped: JailBreak_v1.0_AGA.lha
 Skipped: JamesPond_v0.1_BETA_1MB.lha
 Skipped: JetsonsLegendOfRobotopia_v1.1.lha
+Scanned: Jimmy White's 'Whirlwind' Snooker
 Skipped: JoanOfArc_v0.1.lha
 Skipped: Joust_v1.0_AtariST.lha
 Skipped: KaboomaniaDemo_v1.2.lha
@@ -7604,7 +7615,7 @@ Skipped: LastActionHero_v1.1_Hack_by_AmigaLive.lha
 Skipped: LastActionHero_v1.2_Hack_by_AmigaLive.lha
 Skipped: LCDDreams_v1.0.lha
 Skipped: LCDDreams_v1.0_Fast.lha
-Scanned: Leander Hexaae
+Skipped: Leander_v2.6_Hexaae.lha
 Skipped: LegendsOfValour_v2.0b_0837.lha
 Skipped: LegendsOfValour_v2.0b_De_0525.lha
 Skipped: LegendsOfValour_v2.0b_Fr_1768.lha
@@ -7634,7 +7645,7 @@ Skipped: LockNChase_v1.01_68020.lha
 Skipped: LockNChase_v1.02.lha
 Skipped: LockNChase_v1.02_68020.lha
 Skipped: LockNChase_v1.0_68020.lha
-Scanned: Lollypop Hexaae
+Skipped: Lollypop_v2.2_Hexaae.lha
 Skipped: LordOfTheRingsVolume1_v1.0.lha
 Skipped: LostTreasuresOfInfocom_v1.0.lha
 Skipped: MagicPockets_v3.0_NTSC.lha
@@ -7678,6 +7689,7 @@ Skipped: OutRun_v1.0.1_AGA.lha
 Skipped: OutRun_v1.0.2_AGA.lha
 Skipped: OutRun_v1.0_AGA.lha
 Skipped: PacMan_v1.0.lha
+Skipped: PanzaKickBoxing_v1.7_Hexaae.lha
 Scanned: Panza Kick Boxing Hexaae
 Skipped: Pengo_v1.0.lha
 Skipped: Pengo_v1.0_BETA.lha
@@ -7745,7 +7757,7 @@ Skipped: Splatterhouse_v1.2_PCEngine_AGA.lha
 Skipped: StarWars_v3.0b_0403.lha
 Skipped: Stellar7_v2.0b_NTSC_2026.lha
 Skipped: StoriaAncestrale_v0.9g.lha
-Scanned: Stryx Hexaae
+Skipped: Stryx_v1.3_Hexaae.lha
 Skipped: StuntCarRacerPerformance_v1.6.3.lha
 Skipped: StuntCarRacerPerformance_v2.0.0.lha
 Skipped: StuntCarRacerPerformance_v2.1.0.lha
@@ -7810,7 +7822,7 @@ Skipped: Track&Field_v1.08_AGA.lha
 Skipped: Track&Field_v1.09.lha
 Skipped: Track&Field_v1.09_AGA.lha
 Skipped: Track&Field_v1.0_AGA.lha
-Scanned: Traps NTreasures Hexaae
+Skipped: TrapsNTreasures_v1.1_Hexaae.lha
 Skipped: TumblePop_v1.0_AGA.lha
 Skipped: TumblePop_v1.1_AGA.lha
 Skipped: Turrican2_v0.2_AGA_Build_v10.lha
@@ -7835,7 +7847,7 @@ Skipped: VroomMultiPlayer_v2.0b_2158.lha
 Skipped: Vroom_v2.0b_1295.lha
 Skipped: Vulgus_v1.01_AGA.lha
 Skipped: Vulgus_v1.0_AGA.lha
-Scanned: Warhead
+Skipped: Warhead_v2.0b_1340.lha
 Skipped: WhalesVoyageEnhanced_v1.0b.lha
 Skipped: WhalesVoyageEnhanced_v1.0b_De.lha
 Skipped: WhalesVoyage_v1.0.lha
@@ -7855,14 +7867,14 @@ Skipped: WrathOfTheDemon_v1.01_Scoopex.lha
 Skipped: Xenon2Audio_v0.2b_BETA.lha
 Skipped: Xevious_v1.01_AGA.lha
 Skipped: Xevious_v1.0_AGA.lha
-Scanned: Yie Ar Kung Fu
+Skipped: YieArKungFu_v1.1.lha
 Skipped: ZanyGolf_v2.0b_NTSC_1482.lha
 Skipped: ZippyRace_v1.2.lha
 Skipped: Ziriax_v1.3b_Ross_Ultimate_Edition.lha
 Skipped: Ziriax_v1.3_UltimateEdition_Ross.lha
-Scanned: Zool 2 [AGA]
+Skipped: Zool2_v1.33_AGA_1675.lha
 Skipped: Zool_v3.1_AGA_BETA.lha
-Scanned: Zool [AGA] Hexaae
+Skipped: Zool_v3.2_AGA_Hexaae.lha
 Skipped: Zool_v3.2_BETA.lha
 Skipped: Abduction-WHDL.lha
 Skipped: ABreakingDuoNextAGA-WHDL.lha

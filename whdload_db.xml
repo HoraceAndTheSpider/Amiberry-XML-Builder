@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<whdbooter timestamp="2026-12-16 at 03:00:04">
+<whdbooter timestamp="2026-12-18 at 03:00:03">
 	<game filename="1001StolenIdeas_v1.01_Airwalk" sha1="c1857fce1653d8eec30589f6073377381dd1cfcb">
 		<name>1001 Stolen Ideas</name>
 		<subpath>1001StolenIdeas</subpath>
@@ -297232,7 +297232,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>Cadaver&amp;ThePayoff.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			BW
 			C3:L:Level set:Original Game,The Payoff
@@ -297280,7 +297280,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>ShadowOfTheBeast3.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			BW
 			C1:X:Infinite lives/retries:0
@@ -297308,7 +297308,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>ShadowOfTheBeast3NTSC.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			BW
 			C1:X:Infinite lives/retries:0
@@ -297388,7 +297388,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>BudokanAGAHexaae.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:X:Enhanced AGA:0
 			C1:X:Precise hits:1
@@ -297417,7 +297417,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>ChuckRockHexaae.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:B:Disable Up control (2nd button pressed)
 			C2:B:Unlimited Energy
@@ -297469,7 +297469,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>Gravitar.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:X:infinite lives:1
 			C1:X:cheat keys:4
@@ -297499,7 +297499,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>Gravitar68020.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:X:infinite lives:1
 			C1:X:cheat keys:4
@@ -297605,7 +297605,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>StryxHexaae.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:X:Enable in game keys trainer:0
 			C1:X:Skip intro:1
@@ -297634,7 +297634,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>TrapsNTreasuresHexaae.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:B:2nd button jumps
 			C2:B:Skip intro
@@ -297658,7 +297658,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>Warhead.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:B:Enhanced framerate
 			</custom>
@@ -297745,6 +297745,300 @@
 		</slave>
 		<hardware>
 			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="CapturedDreams_v1.2_BlackLotus_AGA" sha1="afbdc62f6732db6b99af2f1f6990a0269e0f0c93">
+		<name>Captured Dreams [AGA]</name>
+		<subpath>CapturedDreamsAGA</subpath>
+		<variant_uuid>a9b08dc3-0192-5b64-ae5f-c33731279b96</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>CapturedDreamsAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>CapturedDreamsAGA.slave</filename>
+			<datapath>cd</datapath>
+			<custom>
+			C1:B:Restart Demo at End
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="CapturedDreams_v1.2_BlackLotus_AGA_Decrunched" sha1="5f3423455409e2a3ef286d70358283caec18dc69">
+		<name>Captured Dreams [AGA] Dec</name>
+		<subpath>CapturedDreamsAGADec</subpath>
+		<variant_uuid>a1f7c10b-327c-5c8a-929f-dc7154c5afaa</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>CapturedDreamsAGADec.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>CapturedDreamsAGADec.slave</filename>
+			<datapath>cd</datapath>
+			<custom>
+			C1:B:Restart Demo at End
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Flink_v2.5_CD32" sha1="21f7b5d4b8ee93535c8d70eb958eed544dd6e88e">
+		<name>Flink [CD32]</name>
+		<subpath>FlinkCD32</subpath>
+		<variant_uuid>945fad66-f000-5c7b-b61b-3c1444fc5ec6</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>FlinkCD32.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>FlinkCD32.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=CD32
+			PORT1=CD32
+			SCREEN_AUTOHEIGHT=FALSE
+			SCREEN_HEIGHT=400
+			SCREEN_WIDTH=720
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="SimCity_v2.1_2193&amp;1954&amp;1987&amp;1993" sha1="8f1c53221295732a0ffd6d2c40ef992d9451e270">
+		<name>Sim City</name>
+		<subpath>SimCity</subpath>
+		<variant_uuid>318cfcad-ca3e-5654-90db-c02ff99a8224</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>SimCity.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>SimCity.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:L:Start:SimCity,PrintCity (512K only),Terrain Editor
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=MOUSE
+			PORT0=MOUSE
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=FALSE
+			SCREEN_HEIGHT=400
+			SCREEN_WIDTH=640
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="SimCity_v2.1_512KB_0888&amp;1954" sha1="86dc0065a99f767cfb5758be1c7faeeb08f0bc38">
+		<name>Sim City (512Kb)</name>
+		<subpath>SimCity512KB</subpath>
+		<variant_uuid>0d1b6858-63bc-5035-8679-44d58f500a73</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>SimCity512KB.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>SimCity512KB.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:L:Start:SimCity,PrintCity (512K only),Terrain Editor
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=MOUSE
+			PORT0=MOUSE
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=FALSE
+			SCREEN_HEIGHT=400
+			SCREEN_WIDTH=640
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="SimCity_v2.1_CDTV" sha1="36cd434427fdbd804e2236802cd4360e44df4996">
+		<name>Sim City [CDTV]</name>
+		<subpath>SimCityCDTV</subpath>
+		<variant_uuid>782abe82-f6e1-5a8b-824c-9ad6c227d6c6</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>SimCityCDTV.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>SimCityCDTV.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="SimCity_v2.1_NTSC_1953&amp;1954&amp;1987&amp;1993" sha1="cc1637537a5591a91a05d21d7b291e54386ac377">
+		<name>Sim City (NTSC)</name>
+		<subpath>SimCityNTSC</subpath>
+		<variant_uuid>f9840afe-1f5a-51df-869d-57186f42548f</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>SimCityNTSC.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>SimCityNTSC.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:L:Start:SimCity,PrintCity (512K only),Terrain Editor
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			NTSC=TRUE
+			PRIMARY_CONTROL=MOUSE
+			PORT0=MOUSE
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=FALSE
+			SCREEN_HEIGHT=400
+			SCREEN_WIDTH=640
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="F29Retaliator_v3.0b_0022" sha1="a0ad11b03e8c7fb17706c63157414c018cee8b7a">
+		<name>F-29 Retaliator</name>
+		<subpath>F29Retaliator</subpath>
+		<variant_uuid>651724b7-01d5-5dfc-a4b6-a2ebe68fef32</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>F29Retaliator.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>F29Retaliator.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Enhanced framerate (68020+)
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=MOUSE
+			PORT0=MOUSE
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="F29Retaliator_v3.0b_Early2Disk" sha1="232ca1516e89fad8058a9f163eb7bb9233ba85b1">
+		<name>F 29 Retaliator Early</name>
+		<subpath>F29RetaliatorEarly</subpath>
+		<variant_uuid>26a7b476-6d8e-5c84-b445-69d11c4062db</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>F29RetaliatorEarly.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>F29RetaliatorEarly.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Enhanced framerate (68020+)
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="F29Retaliator_v3.0b_NTSC" sha1="d83b62fc69e336f6afefcd3b5bb358d27e8c953a">
+		<name>F 29 Retaliator (NTSC)</name>
+		<subpath>F29RetaliatorNTSC</subpath>
+		<variant_uuid>a339ad97-427a-50a9-b377-7c9abe8bed70</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>F29RetaliatorNTSC.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>F29RetaliatorNTSC.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Enhanced framerate (68020+)
+			</custom>
+		</slave>
+		<hardware>
+			NTSC=TRUE
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="JimmyWhitesWhirlwindSnooker_v3.0b_2466" sha1="809034c606cad280530163ed809d7a2f886629a9">
+		<name>Jimmy White's 'Whirlwind' Snooker</name>
+		<subpath>JimmyWhitesSnooker</subpath>
+		<variant_uuid>172db802-1202-53fa-a661-9706bfdf05b7</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>JimmyWhitesSnooker.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>JimmyWhitesSnooker.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Enhanced framerate (68020+)
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=MOUSE
+			PORT0=MOUSE
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=FALSE
+			SCREEN_HEIGHT=400
+			SCREEN_WIDTH=720
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="PanzaKickBoxing_v1.8_Hexaae" sha1="fcdad9e7bf1aebf671c78fb9eb13f73d0b528440">
+		<name>Panza Kick Boxing Hexaae</name>
+		<subpath>PanzaKickBoxingHexaae</subpath>
+		<variant_uuid>91c9ea21-348e-5891-a82b-351f0fb025e2</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>PanzaKickBoxingHexaae.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>PanzaKickBoxingHexaae.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Crowd Noise
+			C2:B:Unpredictable Fights
+			C3:B:3 Knockdowns = KO
+			</custom>
+		</slave>
+		<hardware>
 			PRIMARY_CONTROL=JOYSTICK
 			PORT0=JOY
 			PORT1=JOY

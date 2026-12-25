@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<whdbooter timestamp="2026-12-23 at 03:00:03">
+<whdbooter timestamp="2026-12-25 at 03:00:03">
 	<game filename="1001StolenIdeas_v1.01_Airwalk" sha1="c1857fce1653d8eec30589f6073377381dd1cfcb">
 		<name>1001 Stolen Ideas</name>
 		<subpath>1001StolenIdeas</subpath>
@@ -298158,7 +298158,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>Harlequin.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:X:Trainer (See Readme):0
 			C2:X:Enable programmers cheat:0
@@ -298184,7 +298184,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>Harlequin512k.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:X:Trainer (See Readme):0
 			C2:X:Enable programmers cheat:0
@@ -298235,7 +298235,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>F1AGA.slave</filename>
-			<datapath></datapath>
+			<datapath />
 		</slave>
 		<hardware>
 			CHIPSET=AGA
@@ -298278,7 +298278,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>ruffntumbleHexaae.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			BW
 			C1:B:Cheat keys (S W I V)
@@ -298286,6 +298286,117 @@
 			</custom>
 		</slave>
 		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Shaft7_v1.3_Bomb_AGA" sha1="02c97a33b594673ea423c78e49c0bef538e35d9b">
+		<name>Shaft 7 [AGA]</name>
+		<subpath>Shaft7AGA</subpath>
+		<variant_uuid>cb6b2803-3a36-5db8-bccd-a7cdfb4e6c43</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>Shaft7AGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>Shaft7AGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:L:At End:LMB to Quit,Quit Demo,Restart Demo
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="MarbleMadness2_v1.1" sha1="4ad6aa738084ed9f03708a4ccb91b09cdc5838d2">
+		<name>Marble Madness 2</name>
+		<subpath>MarbleMadness2</subpath>
+		<variant_uuid>d1377379-6779-5336-940c-71249bcdd125</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>MarbleMadness2.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>MarbleMadness2.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:cheat keys:0
+			C2:X:25 Hz rendering:0
+			C2:X:50 Hz game logic (slower):1
+			C2:X:no tutorial messages:2
+			C2:X:joystick in port 0 (player 2):3
+			C2:X:hide guiding poles:4
+			C3:L:players:2,3
+			C4:L:start levels:normal,set 1,set 2,set 3,king of the mountain
+			C5:L:bonus time:arcade default,easiest,easy,hard,hardest,easiest +10s,easiest +20s
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="MarbleMadness2_v1.1_AGA" sha1="4b0a42ee711f757103f5b8a51d7832969bf3bdfb">
+		<name>Marble Madness 2 [AGA]</name>
+		<subpath>MarbleMadness2AGA</subpath>
+		<variant_uuid>e30f7fa2-19ae-57c6-89cf-43a9ce6fd399</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>MarbleMadness2AGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>MarbleMadness2AGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:cheat keys:0
+			C2:X:25 Hz rendering:0
+			C2:X:50 Hz game logic (slower):1
+			C2:X:no tutorial messages:2
+			C2:X:joystick in port 0 (player 2):3
+			C2:X:hide guiding poles:4
+			C3:L:players:2,3
+			C4:L:start levels:normal,set 1,set 2,set 3,king of the mountain
+			C5:L:bonus time:arcade default,easiest,easy,hard,hardest,easiest +10s,easiest +20s
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="PuzzleBobble_v1.05_AGA" sha1="07a71bfd2cccbcb683a544ecde1e42744731bb4f">
+		<name>Puzzle Bobble [AGA]</name>
+		<subpath>PuzzleBobbleAGA</subpath>
+		<variant_uuid>655371f1-ef00-55a5-bee7-749ddae14ee9</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>PuzzleBobbleAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>PuzzleBobbleAGA.slave</filename>
+			<datapath>Data</datapath>
+			<custom>
+			C1:B:Solo A/V report on Esc
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
 			PRIMARY_CONTROL=JOYSTICK
 			PORT0=JOY
 			PORT1=JOY

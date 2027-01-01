@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<whdbooter timestamp="2026-12-30 at 03:00:03">
+<whdbooter timestamp="2027-01-01 at 03:00:03">
 	<game filename="1001StolenIdeas_v1.01_Airwalk" sha1="c1857fce1653d8eec30589f6073377381dd1cfcb">
 		<name>1001 Stolen Ideas</name>
 		<subpath>1001StolenIdeas</subpath>
@@ -298605,7 +298605,7 @@
 		<slave_libraries>False</slave_libraries>
 		<slave number="1">
 			<filename>Bosconian.slave</filename>
-			<datapath></datapath>
+			<datapath />
 			<custom>
 			C1:X:Unlimited Lives:0
 			C1:X:Invincibility:1
@@ -298648,6 +298648,1022 @@
 			C1:B:Enable Trainer
 			C2:X:Enable CD32 Controls:1
 			C2:X:Disable Mouse:0
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="CatchEm_v2.0_2606" sha1="a5df222d9c1285ff3d486d979b625d96bb702bc6">
+		<name>Catch 'Em</name>
+		<subpath>CatchEm</subpath>
+		<variant_uuid>f7e6e690-29fc-5bf7-91b7-fc35dd753838</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>CatchEm.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>CatchEm.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C2:X:Trainer - Unlimited Time:0
+			C2:X:Trainer - Unlimited Lives:1
+			C2:X:Trainer - Get Anything From Truck:2
+			C2:X:Trainer - In-Game Key (S = Skip Level):3
+			C2:X:Trainer - 4 Bat Hits On Level 36:4
+			C3:L:Trainer - Start Level:1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,Ending
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Intrigue_v1.0" sha1="296fe5150df91e81f5d044f7747b85042ba3c2de">
+		<name>Intrigue</name>
+		<subpath>Intrigue</subpath>
+		<variant_uuid>36500268-84fb-5185-8657-9c437faeda85</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>Intrigue.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>Intrigue.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:L:Level:Medium,Easy,Hard
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="JumpingJackSon_v2.1_1040" sha1="188dbb1c0e80d5181a8a4e25d60f898693ba2741">
+		<name>Jumping Jack'Son</name>
+		<subpath>JumpingJackSon</subpath>
+		<variant_uuid>e0ea6b73-27ba-5a05-b683-1c5294c40788</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>JumpingJackSon.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>JumpingJackSon.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Unlimited Lives:0
+			C1:X:Unlimited Munitions:1
+			C1:X:Invincibility:2
+			C1:X:Frozen Enemies:3
+			C1:X:Enemies Ignore You:4
+			C1:X:One Bounce Fills Whole Zone:5
+			C1:X:3 Records In Juke Box:6
+			C1:X:Enough Notes For Extra Levels:7
+			C1:X:In-Game Key (S = Skip Level):8
+			C2:L:Start Level:Default,Lev01,Lev02,Lev03,Lev04,Chal1,Lev05,Lev06,Lev07,Lev08,Chal2,Lev09,Lev10,Lev11,Lev12,Chal3,Lev13,Lev14,Lev15,Lev16
+			BW
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=FALSE
+			SCREEN_HEIGHT=400
+			SCREEN_WIDTH=720
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Tusker_v1.3" sha1="0e571e3c79bcf3f16c64f3907e78c2125995ae45">
+		<name>Tusker</name>
+		<subpath>Tusker</subpath>
+		<variant_uuid>887d0292-aff3-5c7c-9460-9c43341f0a38</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>Tusker.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>Tusker.slave</filename>
+			<datapath></datapath>
+			<custom>
+			BW
+			C1:X:Infinite Everything:0
+			C2:X:Invincibility:0
+			C3:X:Disable Blitter Patches:0
+			C4:X:Music Select Enabled:0
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+		<custom_controls>
+			joyport1_amiberry_custom_none_leftshoulder=F9
+			joyport1_amiberry_custom_none_rightshoulder=F10
+			joyport1_amiberry_custom_none_start=P
+		</custom_controls>
+	</game>
+	<game filename="AlienSyndrome_v1.1_AGA" sha1="ddfe0d68dd28474e460acfe1426d0c661b0e0730">
+		<name>Alien Syndrome [AGA]</name>
+		<subpath>AlienSyndromeAGA</subpath>
+		<variant_uuid>045da7f9-bb99-5946-a9c4-bc816d800348</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>AlienSyndromeAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>AlienSyndromeAGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Infinite lives (F1):0
+			C1:X:Invulnerability (F2):1
+			C1:X:Small screen 256 pixels (F3):2
+			C1:X:60 Hz NTSC display (F4):3
+			C1:X:Rapid fire (F5):4
+			C1:X:Infinite time (F6):5
+			C1:X:All enemies (F8):6
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="AlienVsPredator_v0.14.7_8MB_AGA" sha1="b11668e4e59c0aa56a8b12e708e3b8784ae052a0">
+		<name>Alien Vs Predator (8MB)AGA</name>
+		<subpath>AlienVsPredator8MBAGA</subpath>
+		<variant_uuid>f4e71850-2d01-51e2-bc12-a9616074685c</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>AlienVsPredator8MBAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>AlienVsPredator8MBAGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:L:Picture size:from AvP.prefs,F1 160x114,F2 320x114,F3 320x228,F3 smaller window
+			C2:L:HUD:from AvP.prefs,strip,original
+			C3:L:Sound:full,smaller set (less memory),off
+			C4:B:FPS counter
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="AlienVsPredator_v0.14.7_AGA" sha1="6cb725bc8a862d4b030ef04a713bc4613ccca7d9">
+		<name>Alien Vs Predator [AGA]</name>
+		<subpath>AlienVsPredatorAGA</subpath>
+		<variant_uuid>1f2aa495-3bac-5d5a-84ed-3996d4771737</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>AlienVsPredatorAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>AlienVsPredatorAGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:L:Picture size:from AvP.prefs,F1 160x114,F2 320x114,F3 320x228,F3 smaller window
+			C2:L:HUD:from AvP.prefs,strip,original
+			C3:L:Sound:full,smaller set (less memory),off
+			C4:B:FPS counter
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Banshee_v4.0_AGA_50fps" sha1="5b1770b2fba4b628d2a410a6b3666458e4967115">
+		<name>Banshee [AGA] 50fps</name>
+		<subpath>BansheeAGA50fps</subpath>
+		<variant_uuid>69a9cac9-8229-5e56-b528-2f4bc2a16eca</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>BansheeAGA50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>BansheeAGA50fps.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Unlimited Energy:0
+			C1:X:Unlimited Lives:1
+			C1:X:Unlimited Loops:2
+			C1:X:F1-F3 = full weapons / F4 = skip level:3
+			C3:L:Start level:1,2,3,4,5
+			C2:L:Ocean animation:On,Off
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="BionicCommando_v1.2_AGA" sha1="7bf7330d4c9442c155a42f5781b5c863fd9b78b1">
+		<name>Bionic Commando [AGA]</name>
+		<subpath>BionicCommandoAGA</subpath>
+		<variant_uuid>6d766c0f-d5c7-573a-9a3b-a2d7a278b5ae</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>BionicCommandoAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>BionicCommandoAGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Infinite lives:0
+			C1:X:Invulnerability:1
+			C1:X:Smoothing off (original scrolling):2
+			C1:X:25 fps (no in-between frames):4
+			C1:X:Enemies at normal speed:5
+			C1:X:No sound effects (music only):6
+			C1:X:No music:7
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="CannonFodder2_v1.17_50fps" sha1="82b412b1a68d1aaa96a8bfe46b85e797c4701ae4">
+		<name>Cannon Fodder 250fps</name>
+		<subpath>CannonFodder250fps</subpath>
+		<variant_uuid>381f1a33-ecd1-5e17-80a1-3e96216a07b7</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>CannonFodder250fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>CannonFodder250fps.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C5:L:Cracktro:None,Paradox
+			C1:X:Infinite Recruits:0
+			C1:X:Infinite Grenades:1
+			C1:X:Infinite Bazookas:2
+			C1:X:Troops Invulnerable:3
+			C4:B:Key `N` to skip phase
+			C3:L:Startmission:Mission 1,Mission 2,Mission 3,Mission 4,Mission 5,Mission 6,Mission 7,Mission 8,Mission 9,Mission 10,Mission 11,Mission 12,Mission 13,Mission 14,Mission 15,Mission 16,Mission 17,Mission 18,Mission 19,Mission 20,Mission 21,Mission 22,Mission 23,Mission 24
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="CannonFodder_v1.1_AGA" sha1="87d598d100d931074ed0789e5a5e711e3b21e32b">
+		<name>Cannon Fodder [AGA]</name>
+		<subpath>CannonFodderAGA</subpath>
+		<variant_uuid>ba9c96ee-b17b-508b-baba-4605988ce6b7</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>CannonFodderAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>CannonFodderAGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Infinite Recruits:0
+			C1:X:Infinite Grenades:1
+			C1:X:Infinite Bazookas:2
+			C1:X:Troops Invulnerable:3
+			C1:X:No timer but map on final phase:4
+			C2:B:Skip `endorsed` screen on english versions
+			C4:B:Key `N` to skip phase
+			C3:L:Startmission:Mission 1,Mission 2,Mission 3,Mission 4,Mission 5,Mission 6,Mission 7,Mission 8,Mission 9,Mission 10,Mission 11,Mission 12,Mission 13,Mission 14,Mission 15,Mission 16,Mission 17,Mission 18,Mission 19,Mission 20,Mission 21,Mission 22,Mission 23,Mission 24
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="CannonFodder_v3.3_50fps" sha1="4b2e3bbb24024d3dd5006b6afca06ec8b9069798">
+		<name>Cannon Fodder 50fps</name>
+		<subpath>CannonFodder50fps</subpath>
+		<variant_uuid>e0bc4b45-8945-5f81-8428-7f434a0f3cf4</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>CannonFodder50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>CannonFodder50fps.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Infinite Recruits:0
+			C1:X:Infinite Grenades:1
+			C1:X:Infinite Bazookas:2
+			C1:X:Troops Invulnerable:3
+			C1:X:No timer but map on final phase:4
+			C2:B:Skip `endorsed` screen on english versions
+			C4:B:Key `N` to skip phase
+			C3:L:Startmission:Mission 1,Mission 2,Mission 3,Mission 4,Mission 5,Mission 6,Mission 7,Mission 8,Mission 9,Mission 10,Mission 11,Mission 12,Mission 13,Mission 14,Mission 15,Mission 16,Mission 17,Mission 18,Mission 19,Mission 20,Mission 21,Mission 22,Mission 23,Mission 24
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="ChaosEngine_v2.1_50fps" sha1="3f76fd4882d6d96adc392ec79d3d98cc17561f8b">
+		<name>Chaos Engine 50fps</name>
+		<subpath>ChaosEngine50fps</subpath>
+		<variant_uuid>ab6a21e0-ea26-5465-924d-7d778d6583f5</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>ChaosEngine50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>ChaosEngine50fps.slave</filename>
+			<datapath></datapath>
+			<custom>
+			C1:X:F7 - Classic 1-Button Joystick:4
+			C1:X:Cheat - Infinite Energy:0
+			C1:X:Cheat - 99 Lives:1
+			C1:X:Cheat - Best Weapon + 6 Specials:2
+			C1:X:Cheat - F8 Skips Level:3
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="DragonSpirit_v1.3_AGA_50fps" sha1="54d4ec329065e7be6a1733671251e42afcbc8e1d">
+		<name>Dragon Spirit [AGA] 50fps</name>
+		<subpath>DragonSpiritAGA50fps</subpath>
+		<variant_uuid>d665a6e3-cc33-5b54-b78a-b016eb609cb6</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>DragonSpiritAGA50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>DragonSpiritAGA50fps.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Unlimited lives:0
+			C1:X:No collision:1
+			C2:L:As Start Level:Level 1,Level 2,Level 3,Level 4,Level 5,Level 6,Level 7,Level 8,Level 9
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="FantasticDizzy_v2.3_AGA_Hexaae" sha1="cd6ebe5aeaaec08810524af5cd730c27f3a6e56b">
+		<name>Fantastic Dizzy [AGA] Hexaae</name>
+		<subpath>FantasticDizzyAGAHexaae</subpath>
+		<variant_uuid>29fafd0b-9b67-5816-98ed-a73f740d5979</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>FantasticDizzyAGAHexaae.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>FantasticDizzyAGAHexaae.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Infinite lives:0
+			C2:X:Blue/2nd button jumps:0
+			C3:L:Start with lives:2,3,4,5
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Flink_v2.5_CD32_Enhanced" sha1="032b579ac15e1248d079c7f3a97c93bbe51d0d04">
+		<name>Flink [CD32] Enh</name>
+		<subpath>FlinkCD32Enh</subpath>
+		<variant_uuid>facd54d4-a826-5d84-9f9f-802ef49547ff</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>FlinkCD32Enh.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>FlinkCD32Enh.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=CD32
+			PORT1=CD32
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Flink_v2.5_CD32_Enhanced_CD_11khz" sha1="08b6f1398a1e8de396ee72dc46f90e789e303057">
+		<name>Flink [CD32] Enh CD 11khz</name>
+		<subpath>FlinkCD32EnhCD11khz</subpath>
+		<variant_uuid>7fd32907-90af-5f69-9df7-af50d386d139</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>FlinkCD32EnhCD11khz.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>FlinkCD32EnhCD11khz.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=CD32
+			PORT1=CD32
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Flink_v2.5_CD32_Enhanced_CD_22khz" sha1="dc765677582885bbea41a979cad95711d2b808c0">
+		<name>Flink [CD32] Enh CD 22khz</name>
+		<subpath>FlinkCD32EnhCD22khz</subpath>
+		<variant_uuid>32315b26-5555-5e7f-9891-c500ad4736c3</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>FlinkCD32EnhCD22khz.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>FlinkCD32EnhCD22khz.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=CD32
+			PORT1=CD32
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Flink_v2.5_CD32_Enhanced_MegaDrive_11khz" sha1="50b02d27fe5736ef1912d01d525425a8928a50ae">
+		<name>Flink [CD32] Enh MD 11khz</name>
+		<subpath>FlinkCD32EnhMD11khz</subpath>
+		<variant_uuid>09602839-103b-5390-9336-8aac243ec41d</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>FlinkCD32EnhMD11khz.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>FlinkCD32EnhMD11khz.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=CD32
+			PORT1=CD32
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Flink_v2.5_CD32_Enhanced_MegaDrive_22khz" sha1="7aa0cd792b25fc2caca406f1ccbdfee10d208beb">
+		<name>Flink [CD32] Enh MD 22khz</name>
+		<subpath>FlinkCD32EnhMD22khz</subpath>
+		<variant_uuid>6dd434ca-e2e1-5b5b-a3f7-46f217bee8a7</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>FlinkCD32EnhMD22khz.Slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>FlinkCD32EnhMD22khz.Slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=CD32
+			PORT1=CD32
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Gods_v3.2_AGA_50fps" sha1="d788f0c5b7f7974ef21f24f2d8529a749774b965">
+		<name>Gods [AGA] 50fps</name>
+		<subpath>GodsAGA50fps</subpath>
+		<variant_uuid>5193459f-769b-531a-a2ce-55b1545f65d7</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>GodsAGA50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>GodsAGA50fps.slave</filename>
+			<datapath></datapath>
+			<custom>
+			BW
+			C1:X:Trainer Infinite Lives:0
+			C5:X:Enable cheat keys (HELP/F1/F2/F8):2
+			C2:B:Second/blue button jumps
+			C3:L:Music volume:Normal,Quiet,Very quiet,Loud,Off
+			C4:B:Disable sound fixes
+			C5:X:Jump Fix by SviRu:0
+			C5:X:Disable volume keys:1
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="GoldenAxe_v1.5_AGA" sha1="455889f63baf917e303e018b9453d23f191b4ac6">
+		<name>Golden Axe [AGA]</name>
+		<subpath>GoldenAxeAGA</subpath>
+		<variant_uuid>d375b96e-5480-5574-8bd0-5981d5525be7</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>GoldenAxeAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>GoldenAxeAGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Infinite lives:0
+			C1:X:Invulnerability:1
+			C1:X:Half frame rate (25/30 fps):2
+			C1:X:No music:3
+			C1:X:No sound effects:4
+			C1:X:60 Hz display:5
+			C1:X:50 Hz game speed (PAL):6
+			C1:X:2-button joystick (jump = button 2 only):7
+			C1:X:No parallax in stage 1 (faster):8
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="GoldenAxe_v1.5_ArcadeMusic_AGA" sha1="7a4c1236ee06a54c370b1e4040174e102bcc2d99">
+		<name>Golden Axe Arcade Music [AGA]</name>
+		<subpath>GoldenAxeArcadeMusicAGA</subpath>
+		<variant_uuid>66b0c7b4-ff62-5bef-adb5-6dae95603a63</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>GoldenAxeArcadeMusicAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>GoldenAxeArcadeMusicAGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:Infinite lives:0
+			C1:X:Invulnerability:1
+			C1:X:Half frame rate (25/30 fps):2
+			C1:X:No music:3
+			C1:X:No sound effects:4
+			C1:X:60 Hz display:5
+			C1:X:50 Hz game speed (PAL):6
+			C1:X:2-button joystick (jump = button 2 only):7
+			C1:X:No parallax in stage 1 (faster):8
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="LethalXcess_v1.3_AGA_50fps" sha1="cd4607f2ceba9af8bd8642c6056ab9b76affbae2">
+		<name>Lethal Xcess [AGA] 50fps</name>
+		<subpath>LethalXcessAGA50fps</subpath>
+		<variant_uuid>821cbbc5-1f6e-55d7-ba29-021c92dac597</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>LethalXcessAGA50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>LethalXcessAGA50fps.slave</filename>
+			<datapath></datapath>
+			<custom>
+			C1:X:Unlimited Lives:0
+			C1:X:Unlimited Energy:1
+			C1:X:Auto Fire Always Enabled:2
+			C1:X:Bad Extras have no Effect:3
+			C1:X:In-Game Keys:4
+			C2:L:Start at Level:1,2,3,4,5,6
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="MarbleMadness2_v1.3" sha1="e1081ceb945da6d9e40149b5c32f8a40784157fc">
+		<name>Marble Madness 2</name>
+		<subpath>MarbleMadness2</subpath>
+		<variant_uuid>b56194c3-d64c-5a9c-b113-8bc439cfd3fb</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>MarbleMadness2.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>MarbleMadness2.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:cheat keys:0
+			C2:X:25 Hz rendering:0
+			C2:X:50 Hz game logic (slower):1
+			C2:X:no tutorial messages:2
+			C2:X:joystick in port 0 (player 2):3
+			C2:X:hide guiding poles:4
+			C3:L:players:2,3
+			C4:L:start levels:normal,set 1,set 2,set 3,king of the mountain
+			C5:L:bonus time:arcade default,easiest,easy,hard,hardest,easiest +10s,easiest +20s
+			</custom>
+		</slave>
+		<hardware>
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="MarbleMadness2_v1.3_AGA" sha1="fe72dd68988b7a365eef822079041bb6d7425006">
+		<name>Marble Madness 2 [AGA]</name>
+		<subpath>MarbleMadness2AGA</subpath>
+		<variant_uuid>d05cf9e9-401e-5321-9ae7-dd2f951af5b8</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>MarbleMadness2AGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>MarbleMadness2AGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:cheat keys:0
+			C2:X:25 Hz rendering:0
+			C2:X:50 Hz game logic (slower):1
+			C2:X:no tutorial messages:2
+			C2:X:joystick in port 0 (player 2):3
+			C2:X:hide guiding poles:4
+			C3:L:players:2,3
+			C4:L:start levels:normal,set 1,set 2,set 3,king of the mountain
+			C5:L:bonus time:arcade default,easiest,easy,hard,hardest,easiest +10s,easiest +20s
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="MarbleMadness_v1.2_AGA" sha1="f51f7541dcd761c8795e7aa75e20c2804506d388">
+		<name>Marble Madness [AGA]</name>
+		<subpath>MarbleMadnessAGA</subpath>
+		<variant_uuid>88930cce-27c4-5d87-b581-33db739ca3d6</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>MarbleMadnessAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>MarbleMadnessAGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:cheat keys:0
+			C2:X:25 Hz rendering:0
+			C2:X:50 Hz game logic (slower):1
+			C2:X:swap mouse ports:2
+			C3:L:start race:practice,beginner,intermediate,aerial,silly,ultimate
+			C4:L:mouse speed:400%,200%,300%,500%
+			C5:L:time (difficulty):operator setting,very easy,easy,normal,hard,very hard
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="MarbleMadness_v1.2_CD32" sha1="d32fab0bb8e261847fc39a5fe9c989a0c1d4c903">
+		<name>Marble Madness [CD32]</name>
+		<subpath>MarbleMadnessCD32</subpath>
+		<variant_uuid>699882ec-87a4-556f-b332-4b8025bdb131</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>MarbleMadnessCD32.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>MarbleMadnessCD32.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:X:cheat keys:0
+			C2:X:25 Hz rendering:0
+			C2:X:50 Hz game logic (slower):1
+			C2:X:swap mouse ports:2
+			C3:L:start race:practice,beginner,intermediate,aerial,silly,ultimate
+			C4:L:mouse speed:400%,200%,300%,500%
+			C5:L:time (difficulty):operator setting,very easy,easy,normal,hard,very hard
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=CD32
+			PORT1=CD32
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="PinballIllusions_v0.7_VikingsTable_AGA" sha1="b9a1cdc30e814ffc672dee7066d77d27897b74db">
+		<name>Pinball Illusions VTAGA</name>
+		<subpath>PinballIllusionsVTAGA</subpath>
+		<variant_uuid>ff3a80a3-98bc-53cf-a818-abfa1d0334cf</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>PinballIllusionsVTAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>PinballIllusionsVTAGA.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Flippers on the shoulder buttons
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="RiskyWoods_v1.2_AGA_50fps" sha1="77afb611d17fb3eca2939e758eacbab043f78017">
+		<name>Risky Woods [AGA] 50fps</name>
+		<subpath>RiskyWoodsAGA50fps</subpath>
+		<variant_uuid>577b684e-88f8-5cf1-982c-cf57c765a9b0</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>RiskyWoodsAGA50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>RiskyWoodsAGA50fps.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			BW
+			C1:X:Unlimited Energy:0
+			C1:X:Unlimited Time:1
+			C1:X:Start with full Weapon Power:2
+			C1:X:Never lose Weapon Power:3
+			C1:X:Bad Extras have no Effect:4
+			C1:X:Start with max. Money:5
+			C1:X:In-Game Keys (ENHTAFI):6
+			C2:B:Jump with 2nd button only
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="RType2_v2.1_AGA_50fps" sha1="e01feb14493ec23169890281cf8728d403c0acbf">
+		<name>RType 2 [AGA] 50fps</name>
+		<subpath>RType2AGA50fps</subpath>
+		<variant_uuid>06483cef-62c3-5bb0-a478-4bd7bbe76902</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>RType2AGA50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>RType2AGA50fps.slave</filename>
+			<datapath></datapath>
+			<custom>
+			C1:X:Invincible:2
+			C1:X:Unlimited lives:0
+			C1:X:Unlimited credits:1
+			C1:X:F8 = skip level:3
+			C2:L:Start level:Default,Lvl 1,Lvl 2,Lvl 3,Lvl 4,Lvl 5,Lvl 6
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="SWIV_v1.9_AGA_50fps" sha1="d7704b40fd90a860ee11c08cc143bcaf97821e57">
+		<name>SWIVAGA 50fps</name>
+		<subpath>SWIVAGA50fps</subpath>
+		<variant_uuid>247e4398-add6-57a3-87c6-6346d91f6505</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>SWIVAGA50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>SWIVAGA50fps.slave</filename>
+			<datapath></datapath>
+			<custom>
+			C1:B:Disable Jump Control (if 2nd button pressed)
+			C2:B:Unlimited Lives
+			C3:L:Weapon Power:Default,1=min,2,3,4,5,6=max
+			C4:L:Weapon Speed:Default,1=faster,2,3,4,5,6,7,8,9,0,11,12=normal
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Truxton_v8_AGA" sha1="0b3f53ba089a116f61a9342d40b916e4fd981801">
+		<name>Truxton [AGA]</name>
+		<subpath>TruxtonAGA</subpath>
+		<variant_uuid>bf3776f7-0207-5c89-b477-e1aae4afceb4</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>TruxtonAGA.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>TruxtonAGA.slave</filename>
+			<datapath></datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Ultracore_g127_AGA" sha1="79c4f5352677f9428d644dbade86967d3c3ee074">
+		<name>Ultracore [AGA]</name>
+		<subpath>UltracoreAGA</subpath>
+		<variant_uuid>021e7012-1710-594e-b53f-9ff9d81de3cc</variant_uuid>
+		<slave_count>2</slave_count>
+		<slave_default>Ultracore.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>Ultracore.slave</filename>
+			<datapath></datapath>
+			<custom>
+			</custom>
+		</slave>
+		<slave number="2">
+			<filename>UltracoreAGA.slave</filename>
+			<datapath></datapath>
+			<custom>
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="WingsOfDeath_v1.03_AGA_50fps" sha1="02c6bd9ce04cf49fde7b72a03f168b50de81012c">
+		<name>Wings Of Death [AGA] 50fps</name>
+		<subpath>WingsOfDeathAGA50fps</subpath>
+		<variant_uuid>ed47d1ad-b0ec-538e-82bb-a0586bc1b6c8</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>WingsOfDeathAGA50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>WingsOfDeathAGA50fps.slave</filename>
+			<datapath>data</datapath>
+			<custom>
+			C1:B:Skip Thalion Intro
+			C2:X:Unlimited Lives:0
+			C2:X:Unlimited Energy:1
+			C2:X:Unlimited Continues:2
+			C2:X:Maximum Weapon Power:3
+			C2:X:Auto Fire Always Enabled:4
+			C2:X:Bad Extras have no Effect:5
+			C2:X:In-Game Keys:6
+			C3:L:Start at Stage:1,2,3,4,5,6,7
+			</custom>
+		</slave>
+		<hardware>
+			CHIPSET=AGA
+			PRIMARY_CONTROL=JOYSTICK
+			PORT0=JOY
+			PORT1=JOY
+			SCREEN_AUTOHEIGHT=TRUE
+			SCREEN_CENTERH=SMART
+			SCREEN_CENTERV=SMART
+		</hardware>
+	</game>
+	<game filename="Xenon2_v1.13_AGA_50fps" sha1="7fd3249f3464ab6cd404df2c7818417c573266a3">
+		<name>Xenon 2 [AGA] 50fps</name>
+		<subpath>Xenon2AGA50fps</subpath>
+		<variant_uuid>fb05379c-09b9-556a-9138-9cf66e1d074c</variant_uuid>
+		<slave_count>1</slave_count>
+		<slave_default>Xenon2AGA50fps.slave</slave_default>
+		<slave_libraries>False</slave_libraries>
+		<slave number="1">
+			<filename>Xenon2AGA50fps.slave</filename>
+			<datapath></datapath>
+			<custom>
+			C1:X:Trainer 9 lives/continues 100000 cash:0
+			C2:X:Skip introduction:0
+			C3:X:Ship control by Hexaae:0
+			C4:X:Cheat keys N S I:0
+			C5:X:Original shop speed:0
+			C5:X:Original buy and sell:1
 			</custom>
 		</slave>
 		<hardware>
